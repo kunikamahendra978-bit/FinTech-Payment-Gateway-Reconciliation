@@ -4,7 +4,6 @@
 
 **Page 1: Executive Leakage Overview**
 ![Executive Dashboard](dashboard_p<img width="1245" height="694" alt="dashboard_page1 png" src="https://github.com/user-attachments/assets/99293edd-1103-43ad-8e47-4c0285953bbf" />
-age1.png)
 
 **Page 2: Transaction Drill-Down & Audit Exception Log**
 ![Transaction Drill-Down](dashboard_page2.png)<img width="1247" height="699" alt="dashboard_page2 png" src="https://github.com/user-attachments/assets/377e7e10-7e66-4ff3-8c57-77174379c297" />
