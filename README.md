@@ -3,10 +3,10 @@
 ## 📊 Project Overview
 
 **Page 1: Executive Leakage Overview**
-![Executive Dashboard](dashboard_p<img width="1245" height="694" alt="dashboard_page1 png" src="https://github.com/user-attachments/assets/99293edd-1103-43ad-8e47-4c0285953bbf" />
+<img width="1245" height="694" alt="dashboard_page1 png" src="https://github.com/user-attachments/assets/99293edd-1103-43ad-8e47-4c0285953bbf" />
 
 **Page 2: Transaction Drill-Down & Audit Exception Log**
-![Transaction Drill-Down](dashboard_page2.png)<img width="1247" height="699" alt="dashboard_page2 png" src="https://github.com/user-attachments/assets/377e7e10-7e66-4ff3-8c57-77174379c297" />
+<img width="1247" height="699" alt="dashboard_page2 png" src="https://github.com/user-attachments/assets/377e7e10-7e66-4ff3-8c57-77174379c297" />
 
 
 An end-to-end financial operations and data analytics project designed to automate **three-way payment reconciliation** across internal Order Ledgers, Payment Gateway Logs (Razorpay, Cashfree, PayU), and Bank Settlement Statements.
